@@ -37,6 +37,10 @@ Antes de recomendar o "original", a "versão completa" ou "copiar só as partes 
 
 Quando o veredito for "não vale", encerre no veredito e na versão mínima. Instalar é decisão do usuário: ofereça só se ele pedir.
 
+## Registrar o teste
+
+Se a memória ou o `CLAUDE.md` indicarem uma pasta de histórico de testes, grave lá, ao fim de toda avaliação (inclusive "não vale"), um dossiê em `dossies/AAAA-MM-nome/DOSSIE.md`, seguindo o `_modelo-dossie.md` da pasta, e uma linha por ferramenta no `README.md` (índice). Antes, procure no índice se a ferramenta já foi avaliada: se sim, acrescente a reavaliação ao dossiê existente. Clone, venv ou saída de teste vai para `material/` do dossiê, não solto na pasta do projeto.
+
 ## Erros comuns
 
 | Erro | Correção |
